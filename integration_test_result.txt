@@ -1,0 +1,232 @@
+Registering user test_user_1761726021@example.org
+Register: 200 {
+  "message": "Registration successful",
+  "success": true
+}
+
+Logging in
+Login: 200 {
+  "email": "test_user_1761726021@example.org",
+  "success": true,
+  "user_id": 8
+}
+
+
+Predicting with model: diabetes
+Predict status: 200 {
+  "features": {
+    "age": 68.0,
+    "blood_pressure": 150.0,
+    "bmi": 31.2,
+    "cholesterol": 250.0,
+    "glucose": 180.0
+  },
+  "label": "High Risk",
+  "model": "Diabetes",
+  "prediction": 1,
+  "probability": 0.995,
+  "success": true
+}
+
+
+Predicting with model: heart_disease
+Predict status: 200 {
+  "features": {
+    "age": 68.0,
+    "blood_pressure": 150.0,
+    "bmi": 31.2,
+    "cholesterol": 250.0,
+    "glucose": 180.0
+  },
+  "label": "High Risk",
+  "model": "Heart Disease",
+  "prediction": 1,
+  "probability": 1.0,
+  "success": true
+}
+
+
+Predicting with model: stroke
+Predict status: 200 {
+  "features": {
+    "age": 68.0,
+    "blood_pressure": 150.0,
+    "bmi": 31.2,
+    "cholesterol": 250.0,
+    "glucose": 180.0
+  },
+  "label": "Low Risk",
+  "model": "Stroke",
+  "prediction": 0,
+  "probability": 0.205,
+  "success": true
+}
+
+
+Predicting with model: hypertension
+Predict status: 200 {
+  "features": {
+    "age": 68.0,
+    "blood_pressure": 150.0,
+    "bmi": 31.2,
+    "cholesterol": 250.0,
+    "glucose": 180.0
+  },
+  "label": "Low Risk",
+  "model": "Hypertension",
+  "prediction": 0,
+  "probability": 0.145,
+  "success": true
+}
+
+
+Predicting with model: kidney_disease
+Predict status: 200 {
+  "features": {
+    "age": 68.0,
+    "blood_pressure": 150.0,
+    "bmi": 31.2,
+    "cholesterol": 250.0,
+    "glucose": 180.0
+  },
+  "label": "Low Risk",
+  "model": "Kidney Disease",
+  "prediction": 0,
+  "probability": 0.105,
+  "success": true
+}
+
+
+Predicting with model: liver_disease
+Predict status: 200 {
+  "features": {
+    "age": 68.0,
+    "blood_pressure": 150.0,
+    "bmi": 31.2,
+    "cholesterol": 250.0,
+    "glucose": 180.0
+  },
+  "label": "Low Risk",
+  "model": "Liver Disease",
+  "prediction": 0,
+  "probability": 0.015,
+  "success": true
+}
+
+
+Predicting with model: cancer
+Predict status: 200 {
+  "features": {
+    "age": 68.0,
+    "blood_pressure": 150.0,
+    "bmi": 31.2,
+    "cholesterol": 250.0,
+    "glucose": 180.0
+  },
+  "label": "High Risk",
+  "model": "Cancer",
+  "prediction": 1,
+  "probability": 0.615,
+  "success": true
+}
+
+
+Fetching history
+History status: 200 {
+  "history": [
+    {
+      "age": 68.0,
+      "blood_pressure": 150.0,
+      "bmi": 31.2,
+      "cholesterol": 250.0,
+      "glucose": 180.0,
+      "id": 35,
+      "label": "High Risk",
+      "model": "cancer",
+      "probability": 0.615,
+      "timestamp": "2025-10-29T08:20:22.591854"
+    },
+    {
+      "age": 68.0,
+      "blood_pressure": 150.0,
+      "bmi": 31.2,
+      "cholesterol": 250.0,
+      "glucose": 180.0,
+      "id": 34,
+      "label": "Low Risk",
+      "model": "liver_disease",
+      "probability": 0.015,
+      "timestamp": "2025-10-29T08:20:22.570613"
+    },
+    {
+      "age": 68.0,
+      "blood_pressure": 150.0,
+      "bmi": 31.2,
+      "cholesterol": 250.0,
+      "glucose": 180.0,
+      "id": 33,
+      "label": "Low Risk",
+      "model": "kidney_disease",
+      "probability": 0.105,
+      "timestamp": "2025-10-29T08:20:22.537418"
+    },
+    {
+      "age": 68.0,
+      "blood_pressure": 150.0,
+      "bmi": 31.2,
+      "cholesterol": 250.0,
+      "glucose": 180.0,
+      "id": 32,
+      "label": "Low Risk",
+      "model": "hypertension",
+      "probability": 0.145,
+      "timestamp": "2025-10-29T08:20:22.508422"
+    },
+    {
+      "age": 68.0,
+      "blood_pressure": 150.0,
+      "bmi": 31.2,
+      "cholesterol": 250.0,
+      "glucose": 180.0,
+      "id": 31,
+      "label": "Low Risk",
+      "model": "stroke",
+      "probability": 0.205,
+      "timestamp": "2025-10-29T08:20:22.469233"
+    },
+    {
+      "age": 68.0,
+      "blood_pressure": 150.0,
+      "bmi": 31.2,
+      "cholesterol": 250.0,
+      "glucose": 180.0,
+      "id": 30,
+      "label": "High Risk",
+      "model": "heart_disease",
+      "probability": 1.0,
+      "timestamp": "2025-10-29T08:20:22.424262"
+    },
+    {
+      "age": 68.0,
+      "blood_pressure": 150.0,
+      "bmi": 31.2,
+      "cholesterol": 250.0,
+      "glucose": 180.0,
+      "id": 29,
+      "label": "High Risk",
+      "model": "diabetes",
+      "probability": 0.995,
+      "timestamp": "2025-10-29T08:20:22.393290"
+    }
+  ],
+  "success": true
+}
+
+
+Logging out
+Logout: 200 {
+  "success": true
+}
+
+
+Smoke test completed
